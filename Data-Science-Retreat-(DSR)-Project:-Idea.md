@@ -1,4 +1,4 @@
-# So you really want a data scientist?
+### So you really want a data scientist?
 In such a newly trendy and fast moving field understanding the various different roles can be a nightmare, particularly for hiring managers without direct exposure to the field. Similarly it can be difficult for those working in the field to work out what’s a reasonable salary expectation. Market averages and job titles just aren’t that useful. We’re intending to help fix that problem.
 Project Objective: To produce an application which suggests a job title and salary for data professionals based on job description alone.
 
