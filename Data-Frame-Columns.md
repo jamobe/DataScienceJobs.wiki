@@ -1,6 +1,6 @@
 In order to ensure consistency of the output data frames, when scraping across various websites with different structures we use the following agreed column headings, with null values possible where an advert does not contain that information.
 
-job_title _Stated job title_
+job_title _Stated job title_ \n
 company:_Company or recruiter advertising the job_
 description: _Text of the job description_
 salary: _stated salary/ salary range_
