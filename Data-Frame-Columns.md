@@ -2,7 +2,7 @@ In order to ensure consistency of the output data frames, when scraping across v
 
 **job_title:** _Stated job title_ 
 
-**company:**_Company or recruiter advertising the job_
+**company:** _Company or recruiter advertising the job_
 
 **description:** _Text of the job description_
 
