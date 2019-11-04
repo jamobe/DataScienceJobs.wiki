@@ -26,4 +26,8 @@ In order to ensure consistency of the output data frames, when scraping across v
 
 **ref_code:** _job ref code stated_
 
+**url:** _url from which the job was scraped_
+
+**extraction_data:** _date at which data was extracted_
+
  
